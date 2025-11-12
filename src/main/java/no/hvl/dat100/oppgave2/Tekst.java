@@ -8,7 +8,7 @@ public class Tekst extends Innlegg {
 	// TODO: objektvariable 
 	
 	public Tekst () {
-		
+		test
 	}
 	
 	public Tekst(int id, String bruker, String dato, String tekst) {

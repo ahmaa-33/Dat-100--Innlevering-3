@@ -7,7 +7,7 @@ public abstract class Innlegg {
 	// TODO - deklarering av objektvariable
 	
 	public Innlegg() {
-		
+		rwrun n fjksnijsdfnijsdf piaa
 	}
 	
 	public Innlegg(int id, String bruker, String dato) {
